@@ -34,7 +34,7 @@
     "@types/node": "22.20.6",
     "eslint": "9.39.5",
     "eslint-config-next": "16.4.6",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "@playwright/test": "1.65.1",
     "cross-env": "10.1.0"
   }
